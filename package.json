@@ -1,0 +1,19 @@
+{
+  "name": "couture-ai-sales",
+  "version": "1.0.0",
+  "description": "AI-automated sales system for KATYALS Couture - WhatsApp, Instagram, Facebook, Shopify",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "airtable": "^0.12.2",
+    "@anthropic-ai/sdk": "^0.27.0",
+    "body-parser": "^1.20.2"
+  }
+}
